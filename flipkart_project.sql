@@ -50,6 +50,11 @@ having count(*)>1; --- this is how you cab do group by values
 
 select * from flipkart_db order by price; --- this helps to show all the item by prixe low to high
 
+select * from flipkart_db limit 3; --- this is how ypu can limit show 
 
+select price  as price_,worker_name as worker
+from flipkart_db; ---this is how you can change the data name for tempory
+select * from flipkart_db;
 
+select distinct category from flipkart_db;---this is you see the unique i  the data base
 
